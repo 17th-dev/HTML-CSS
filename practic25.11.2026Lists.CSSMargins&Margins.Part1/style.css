@@ -1,0 +1,35 @@
+h1 {
+    font-size: 25px;
+    color: darkslateblue;
+}
+
+/*Task 1*/
+
+#spanWord {
+    color: chocolate;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    size: 5px;
+    font-style: italic;
+}
+
+#spanString {
+    color: crimson;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    size: 15%;
+    font-style: oblique;
+}
+
+#spanParagraph {
+    color: darkgreen;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    size: 30em;
+    font-style: inherit;
+}
+
+#some {
+    color: blue;
+}
+
+.content {
+    border: 2px solid #369;
+}
