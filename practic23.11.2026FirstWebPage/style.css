@@ -1,4 +1,73 @@
-.container {
-    background-color: #248108;
-    padding: 55px 40px;
+body {
+    margin: 0;
+    background: radial-gradient(farthest-corner at 100% 90%,
+            rgb(209, 39, 39), #2e8fd8);
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    line-height: 1.1;
+    font-family: 'Roboto', "Lucida Sans Unicode",
+        sans-serif;
+    background: radial-gradient(farthest-corner at 50% 50%,
+            rgb(209, 39, 67), #2e8fd8);
+    color: #0C213B;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+font-family: 'Playpen Sans', cursive;
+font-weight: 700;
+    font-size: 2em;
+    padding: 10px;
+    color: #d09d3d;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, .3);
+}
+
+caption:before,
+caption:after {
+    content: "\274B";
+    color: #d09d3d;
+    margin: 0 10px;
+}
+
+th {
+    font-family: 'Playpen Sans', cursive;
+    padding: 10px;
+    color: #d09d3d;
+    border: 1px solid #000000;
+}
+
+td {
+    font-family: 'Playpen Sans', cursive;
+    font-size: 0.8em;
+    color: #d09d3d;
+    border: 1px solid #000000;
+    padding: 5px 7px;
+    border: 1px solid #3624d4;
+}
+
+.first {
+    font-family: 'Playpen Sans', cursive;
+    font-size: 1em;
+    color: #d09d3d;
+    font-weight: bold;
+    text-align: center;
+}
+
+.calf {
+    background-image: url("backgroundcafe.png");
+    background-size: contain;
+    height: 100px;
+    width: 180px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
 }

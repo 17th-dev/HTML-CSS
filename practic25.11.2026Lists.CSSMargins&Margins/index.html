@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Homework25.11.2026</title>
+</head>
+
+<body>
+    <h1>1 task. Demonstration white-space & word-spacing</h1>
+
+    <!--1. Создайте абзац <p> с длинным текстом и примените свойства
+white-space и word-spacing к нему. Используйте значения nowrap, pre,
+pre-wrap, pre-line для white-space, чтобы контролировать разрывы
+строк и обработку пробелов. Измените значение word-spacing для
+управления промежутками между словами. Наблюдайте, как из-
+менение этих свойств влияет на представление и форматирование
+текста внутри абзаца.-->
+
+    <div class="Task1">
+        <div id="White-Space & Word-Spacing">
+            <!-- 1. NOWRAP -->
+            <details>
+                <summary>1. white-space: nowrap (все пробелы и переносы схлопываются в один пробел, строка не
+                    переносится)
+                </summary>
+                <p class="PNowrap">Слово1 Слово2 Слово3
+                    Слово4 Слово5</p>
+            </details>
+
+            <!-- 2. PRE -->
+            <details>
+                <summary>2. white-space: pre (сохраняются ВСЕ пробелы и переносы ровно как в коде)</summary>
+                <p class="PPre">Слово1 Слово2 Слово3
+                    Слово4ААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА</p>
+            </details>
+
+            <!-- 3. PRE-WRAP -->
+            <details>
+                <summary>3. white-space: pre-wrap (сохраняет пробелы и переносы, но ДОБАВЛЯЕТ автоматический перенос
+                    длинных
+                    строк)</summary>
+                <p class="PPre-wrap">Слово1 Слово2 Слово3
+                    Слово4ААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААААА</p>
+            </details>
+
+            <!-- 4. PRE-LINE -->
+            <details>
+                <summary>4. white-space: pre-line (сохраняет ТОЛЬКО переносы, пробелы схлопываются в один)</summary>
+                <p class="PPre-line">Слово1 Слово2 Слово3
+                    Слово4 Слово5</p>
+            </details>
+        </div>
+
+
+    </div>
+
+    <h1>2 task. Demonstration line-height</h1>
+
+    <!--2. Создайте несколько абзацев `<p>` с различными значениями свой-
+ства `line-height`. Измените значение `line-height` на большее и мень-
+шее значение, чтобы увидеть, как это влияет на расстояние между
+строками текста. Экспериментируйте с единицами измерения, таки-
+ми как пиксели, проценты и "em".-->
+
+    <div class="Task2">
+        <div id="Line-Height">
+            <details>
+                <summary>line-height: 10px;</summary>
+                <p class="LH1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, aperiam!</p>
+            </details>
+            <details>
+                <summary>line-height: 30px;</summary>
+                <p class="LH2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, reprehenderit?</p>
+            </details>
+            <details>
+                <summary>line-height: 10%;</summary>
+                <p class="LH3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, quia!</p>
+            </details>
+            <details>
+                <summary>line-height: 50%;</summary>
+                <p class="LH4">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolore, iste!</p>
+            </details>
+            <details>
+                <summary>line-height: 50em;</summary>
+                <p class="LH5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, adipisci.</p>
+            </details>
+        </div>
+    </div>
+
+    <h1>3 task. Demonstration multi-level list</h1>
+
+    <!--3. Создайте многоуровневый (три уровня) список, состоящий из вло-
+женных маркированных (ul) и нумерованных (ol) списков. Раздели-
+те пункты списка на уровни, чтобы создать иерархию. Стилизуйте
+каждый уровень списка с помощью CSS, изменяя отступы, разме-
+ры и цвета. Используйте разные маркеры для обозначения уровня
+вложенности.-->
+
+    <div class="Task3">
+        <div id="Multi-level-list">
+            <details>
+                <summary>Multi-level list</summary>
+
+                <ul class="level-1">
+                    <li>Computer Games
+                        <ol class="level-2">
+                            <li>Shooters
+                                <ul class="level-3">
+                                    <li>Counter-Strike 2</li>
+                                    <li>Valorant</li>
+                                    <li>Call of Duty</li>
+                                </ul>
+                            </li>
+                            <li>Strategies
+                                <ul class="level-3">
+                                    <li>StarCraft II</li>
+                                    <li>Civilization VI</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </li>
+                    <li>Role-Playing Games (RPG)
+                        <ol class="level-2">
+                            <li>Open World
+                                <ul class="level-3">
+                                    <li>The Witcher 3</li>
+                                    <li>Cyberpunk 2077</li>
+                                    <li>Elden Ring</li>
+                                </ul>
+                            </li>
+                            <li>Classic RPGs
+                                <ul class="level-3">
+                                    <li>Baldur's Gate 3</li>
+                                    <li>Divinity: Original Sin 2</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </li>
+                </ul>
+
+            </details>
+        </div>
+    </div>
+
+    <h1>4 task. Demonstration of style attribute and !important</h1>
+
+    <!--4. Создайте абзац текста. Измените в нем при помощи атрибута style
+цвет текста на зеленый. Затем добавьте этомe классу атрибут id. Сти-
+лизуйте элемент, используя селектор по id, поменяв цвет текста на
+желтый. Для того, чтобы изменения цвета вступили в силу, добавьте
+к свойству цвета шрифта правило !important.-->
+
+    <div class="Task4">
+        <div id="Attribute-priority">
+            <details>
+                <summary>Priority attribute</summary>
+                <p style="color: green;" id="PTask4">Lorem ipsum dolor sit amet.</p>
+            </details>
+        </div>
+    </div>
+
+</body>
+
+</html>

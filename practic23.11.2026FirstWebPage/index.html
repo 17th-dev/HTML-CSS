@@ -1,58 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="My first practic HTML and CSS.">
-    <meta name="keywords" content="education, html, css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>First Web</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
-    <link href="./icons/science.png" rel="icon" type="image/png">
+    <!-- Предварительное подключение для ускорения загрузки шрифтов -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Подключение Playpen Sans (рукописный, кириллица) + Roboto (основной текст) -->
+<link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <title>Меню</title>
 </head>
 
 <body>
+    <table>
+        <caption>Меню ресторана "Veg Life"</caption>
+        <thead>
+            <tr>
+                <th rowspan="2" class="calf" aria-label="Логотип Veg Life"></th>
+                <th colspan="2" scope="col">Холодные блюда</th>
+                <th colspan="2" scope="col">Горячие блюда</th>
+                <th rowspan="2" scope="row">Десерты</th>
+            </tr>
+            <tr>
+                <td class="first">Салаты</td>
+                <td class="first">Закуски</td>
+                <td class="first">Первые блюда</td>
+                <td class="first">Вторые блюда</td>
+            </tr>
+        </thead>
 
-    <div class="container">
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Sint repellendus natus quaerat odit quae inventore commodi.
-            Corrupti, exercitationem suscipit
-            fuga deserunt tempore eaque atque voluptatibus tempora.
-            Delectus iusto incidunt mollitia.
-        </p>
-    </div>
-
-    <ul>
-        <li>1</li>
-        <li>2</li>
-        <li>3</li>
-    </ul>
-
-
+        <tbody>
+            <tr>
+                <td rowspan="3" class="first">Русская</td>
+                <td>Винегрет</td>
+                <td>Сейтан с хреном</td>
+                <td>Щи с квашеной капустой</td>
+                <td>Вареники с картошкой</td>
+                <td>Печеные яблоки с медом</td>
+            </tr>
+            <tr>
+                <td>Оливье</td>
+                <td>Студень (агар)</td>
+                <td>Рассольник домашний</td>
+                <td>Вег-нагетсы запеченые в сметане</td>
+                <td>Блинчатый пирог</td>
+            </tr>
+            <tr>
+                <td>салат под "шубой"</td>
+                <td>Вег заливное</td>
+                <td>Солянка</td>
+                <td>Котлеты "Пожарские" (чечевица)</td>
+                <td>Пирожное "Картошка"</td>
+            </tr>
+            <tr>
+                <td rowspan="3" class="first">Испанская</td>
+                <td>Севиче из нори</td>
+                <td>Эмпанадас</td>
+                <td>Хлебный суп с чесноком</td>
+                <td>Паэлья с вег-продуктами</td>
+                <td>Чуррос</td>
+            </tr>
+            <tr>
+                <td>Тимбал из авокадо</td>
+                <td>Ахотомате</td>
+                <td>Астурийская фабада</td>
+                <td>Вег раксо</td>
+                <td>Альмойшавена</td>
+            </tr>
+            <tr>
+                <td>Фасоль с вег-ветчиной</td>
+                <td>Чанфайна</td>
+                <td>Суп с манными клецками </td>
+                <td>Тортилья картофельная</td>
+                <td>Бунуэлос</td>
+            </tr>
+            <tr>
+                <td rowspan="3" class="first">Французская</td>
+                <td>Вогезский салат</td>
+                <td>Рийет из жаренного сыра</td>
+                <td>Баклажанный крем-суп "Ренуар"</td>
+                <td>Картофель огратен</td>
+                <td>Бриоши</td>
+            </tr>
+            <tr>
+                <td>Салат "Панзанелла"</td>
+                <td>Делисьез из сыра</td>
+                <td>Французский тыквенный суп</td>
+                <td>Гратин </td>
+                <td>Лигурийский лимонный пирог</td>
+            </tr>
+            <tr>
+                <td>Тар-тар</td>
+                <td>Маринованный вег-лосось</td>
+                <td>Суп "Конти"</td>
+                <td>Тартифлетт</td>
+                <td>Саварен "Триумф"</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 
 </html>
-
-<!--
-Перечислите основные элементы базовой структуры
-HTML-документа.
-    DOCTYPE, html, head, body, title, h, p, div
-
-За что отвечает Атрибут "refresh"?
-используется внутри атрибута http-equiv тега <meta>,
-отвечает за автоматическую перезагрузку страницы или
-перенаправление пользователя на другой URL
-через заданное количество секунд.
-
-Для чего служит элемент title?
-Чтобы дать документу название. Название,
-или заголовок документа, будет видно только в
-строке заголовка браузера или на вкладке страницы.
-
-Какие оновные атрибуты тега meta Вы знаете?
-charset - Указывает кодировку символов документа.
-name - Задает имя метаданных. Работает в паре с content.
-content - Задает значение для атрибута name или http-equiv.
-http-equiv - Эмулирует HTTP-заголовок.
--->
