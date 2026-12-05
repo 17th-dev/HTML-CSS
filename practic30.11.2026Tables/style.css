@@ -1,7 +1,8 @@
 /* Базовые стили в темных тонах */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #121212; /* Глубокий темный фон */
+    background-color: #121212;
+    /* Глубокий темный фон */
     color: #e0e0e0;
     padding: 40px 20px;
     display: flex;
@@ -10,7 +11,8 @@ body {
 }
 
 h1 {
-    color: #00ffcc; /* Неоновый бирюзовый */
+    color: #00ffcc;
+    /* Неоновый бирюзовый */
     text-transform: uppercase;
     letter-spacing: 3px;
     text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
@@ -20,7 +22,8 @@ h1 {
 .table-container {
     width: 100%;
     max-width: 900px;
-    overflow-x: auto; /* Скролл для мобилок */
+    overflow-x: auto;
+    /* Скролл для мобилок */
     border-radius: 10px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
@@ -33,8 +36,10 @@ table {
 }
 
 /* 4. Горизонтальные линии сетки */
-td, th {
-    border-bottom: 1px solid #333333; /* Темные линии */
+td,
+th {
+    border-bottom: 1px solid #333333;
+    /* Темные линии */
     padding: 15px 20px;
 }
 
@@ -96,5 +101,6 @@ tbody tr:hover {
     background-size: cover;
     background-position: center;
     color: #fff;
-    text-shadow: 1px 1px 3px #000; /* Чтобы текст читался на фоне */
+    text-shadow: 1px 1px 3px #000;
+    /* Чтобы текст читался на фоне */
 }
