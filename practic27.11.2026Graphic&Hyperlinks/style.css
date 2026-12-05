@@ -1,0 +1,103 @@
+/* ================= ОБЩИЕ СТИЛИ ================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.task {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ================= ЗАДАНИЕ 1 ================= */
+.links-container a {
+    padding: 10px 20px;
+    margin-right: 15px;
+    color: #3498db;
+    text-decoration: none;
+    border: 1px solid #3498db;
+    border-radius: 5px;
+}
+
+/* Сам псевдокласс :hover */
+.links-container a:hover {
+    background-color: #3498db;
+    color: #000000;
+    border-color: #b92929;
+}
+
+/* ================= ЗАДАНИЕ 2 ================= */
+.list-container {
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+/* Псевдокласс :first-child */
+.list-container :first-child {
+    color: #e74c3c;
+    /* Красный цвет */
+    font-weight: bold;
+    padding-left: 10px;
+    border-left: 4px solid #e74c3c;
+    /* Декоративная полоска слева */
+}
+
+/* ================= ЗАДАНИЕ 3 ================= */
+.image {
+    /* Если картинки нет, будет серый фон */
+    background-color: #ccc;
+
+    /* Подставь сюда свою картинку */
+    background-image: url("./image/IMG_2605.png");
+
+    background-repeat: no-repeat;
+    /* Отменяем повторение */
+    background-size: cover;
+    /* Растягиваем на весь блок */
+    background-position: center;
+    /* Центрируем картинку */
+
+    height: 200px;
+    padding: 200px;
+}
+
+/* ================= ЗАДАНИЕ 4 ================= */
+.gradient {
+    background-image: linear-gradient(135deg, #c9903c 0%, #764ba2 100%);
+
+    height: 150px;
+    color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ================= ЗАДАНИЕ 5 ================= */
+.image-pattern {
+    background-image: url("./image/IMG_2768.JPG");
+
+    background-color: #ccc;
+
+    background-repeat: repeat;
+
+    height: 193px;
+    padding: 200px;
+}
