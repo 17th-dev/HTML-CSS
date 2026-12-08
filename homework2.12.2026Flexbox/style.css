@@ -1,0 +1,161 @@
+body {
+    font-family: sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+/* Контейнер для карточек */
+.catalog {
+    display: flex;
+    flex-wrap: wrap;
+    /* Разрешаем перенос на новые строки */
+    gap: 20px;
+    /* Отступы между карточками (и по горизонтали, и по вертикали) */
+    justify-content: center;
+    /* Центрируем весь блок карточек на странице */
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Центрируем контейнер на экране */
+}
+
+/* Сама карточка товара */
+.card {
+    width: 220px;
+    /* Фиксированная ширина, как в задании */
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    /* Элементы внутри карточки идут сверху вниз */
+    justify-content: space-between;
+    /* Кнопка всегда прижата к низу */
+}
+
+/* Картинка */
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Заголовок */
+.card-title {
+    font-size: 14px;
+    color: #333;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+/* Цена */
+.card-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+/* Цвета */
+.card-colors {
+    font-size: 14px;
+    color: #333;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+/* --- Стили для ШТОРКИ --- */
+.size-selector {
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 15px;
+}
+
+/* Убираем стандартный черный треугольник слева */
+.size-selector summary {
+    list-style: none;
+    /* Убираем маркер */
+    display: flex;
+    /* Делаем флекс, чтобы выровнять текст и стрелку */
+    justify-content: space-between;
+    /* Текст слева, стрелка справа */
+    align-items: center;
+    padding: 10px 0;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Убираем маркер для Safari */
+.size-selector summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Создаем свою кастомную стрелочку (галочку) */
+.size-selector summary::after {
+    content: "▼";
+    font-size: 10px;
+    color: #888;
+    transition: transform 0.3s ease;
+}
+
+/* Когда шторка открыта, поворачиваем стрелочку вверх */
+.size-selector[open] summary::after {
+    transform: rotate(180deg);
+}
+
+/* Контент внутри шторки */
+.sizes-content {
+    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Красивые кнопки-размеры (вместо уродливых радиокнопок) */
+.size-btn {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    background: #fff;
+}
+
+/* Когда радиокнопка ВНУТРИ label выбрана, меняем стиль самого label */
+.size-btn:has(input[type="radio"]:checked) {
+    border-color: #008a4e;
+    /* Зеленая рамка */
+    background-color: #e6f7ef;
+    /* Светло-зеленый фон */
+    color: #008a4e;
+    /* Зеленый текст */
+    font-weight: bold;
+    /* Жирный шрифт */
+}
+
+/* Эффект при наведении на размер */
+.size-btn:hover {
+    border-color: #008a4e;
+    color: #008a4e;
+}
+
+/* Кнопка */
+.card-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #008a4e;
+    /* Зеленый цвет, как на скрине */
+    border: 2px solid #008a4e;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.card-btn:hover {
+    background-color: #008a4e;
+    color: white;
+}

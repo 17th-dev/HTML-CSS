@@ -1,0 +1,134 @@
+/* ================= БАЗОВЫЕ СТИЛИ ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Чтобы padding не увеличивал ширину */
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #333333; /* Темно-серый фон, как на картинке */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Растягиваем на весь экран */
+    line-height: 1.5;
+}
+
+/* ================= ШАПКА (HEADER) ================= */
+.cover-header {
+    display: flex;
+    justify-content: space-between; /* Логотип слева, меню справа */
+    align-items: center;
+    padding: 20px 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto; /* Центрируем шапку */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #999;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* Активная ссылка (Home) с белым подчеркиванием */
+.nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 2px;
+}
+
+/* ================= ОСНОВНОЙ КОНТЕНТ (MAIN) ================= */
+.cover-main {
+    flex: 1; /* Занимает всё свободное пространство между шапкой и подвалом */
+    display: flex;
+    align-items: center; /* Центрируем по вертикали */
+    justify-content: center; /* Центрируем по горизонтали */
+    padding: 20px;
+}
+
+.hero-section {
+    text-align: center;
+    max-width: 700px; /* Ограничиваем ширину текста */
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    font-size: 20px;
+    color: #cccccc; /* Светло-серый текст */
+    margin-bottom: 30px;
+}
+
+/* Кнопка "Learn more" */
+.btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #333333;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e6e6e6;
+}
+
+/* ================= ПОДВАЛ (FOOTER) ================= */
+.cover-footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #777;
+}
+
+.cover-footer a {
+    color: #999;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.cover-footer a:hover {
+    color: #fff;
+}
+
+/* ================= АДАПТИВНОСТЬ (Отзывчивый дизайн) ================= */
+@media (max-width: 768px) {
+    .cover-header {
+        flex-direction: column; /* На телефонах логотип и меню встают друг под другом */
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px; /* Уменьшаем заголовок на мобильных */
+    }
+
+    .hero-section p {
+        font-size: 18px;
+    }
+}
