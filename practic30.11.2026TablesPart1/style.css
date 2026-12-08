@@ -1,0 +1,74 @@
+/* Базовые стили для страницы */
+body {
+    font-family: sans-serif;
+    padding: 40px;
+}
+
+/* Заголовок над таблицей */
+.table-title {
+    text-align: center;
+    font-size: 1.2em;
+    font-family: serif;
+    margin-bottom: 10px;
+}
+
+/* --- ГЛАВНАЯ ТАБЛИЦА --- */
+.main-table {
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    margin: 0 auto;
+    border: 2px solid black;
+    /* Внешняя толстая рамка */
+}
+
+/* Ячейки главной таблицы */
+.main-table th,
+.main-table td {
+    border: 2px solid black;
+    /* Внутренние тонкие рамки */
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Класс для жирного текста */
+.bold {
+    font-weight: bold;
+}
+
+/* Ширина колонок (чтобы таблица выглядела ровно) */
+.cell-ci {
+    width: 35%;
+}
+
+.cell-genders {
+    width: 20%;
+}
+
+.cell-by-gender {
+    width: 45%;
+}
+
+/* Стили для вложенной таблицы */
+.nested-table {
+    width: 100%;
+    border-collapse: separate;
+    border: 2px solid black;
+    /* Рамка вокруг вложенной таблицы */
+    margin: 0 auto;
+}
+
+/* Ячейки вложенной таблицы */
+.nested-table th,
+.nested-table td {
+    border: 1px solid black;
+    padding: 6px 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Отступы для ячейки с вложенной таблицей */
+.cell-nested {
+    padding: 10px !important;
+}
