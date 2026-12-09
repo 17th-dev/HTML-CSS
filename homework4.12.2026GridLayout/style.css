@@ -1,0 +1,187 @@
+/* ================= БАЗОВЫЕ СТИЛИ ================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+}
+
+/* Общие стили для всех блоков (чтобы было красиво и по центру) */
+.grid-container>* {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    padding: 20px;
+}
+
+/* Цвета блоков (взяты из макета) */
+.header {
+    background-color: #1a252f;
+}
+
+.menu {
+    background-color: #e74c3c;
+}
+
+.hero {
+    background-color: #4a86c5;
+}
+
+.main {
+    background-color: #1a252f;
+}
+
+.banner {
+    background-color: #f1c40f;
+    color: #333;
+}
+
+.extra {
+    background-color: #48c9b0;
+}
+
+.image {
+    background-color: #d6eaf8;
+    color: #333;
+}
+
+/* ================= 1. МОБИЛЬНАЯ ВЕРСИЯ (по умолчанию) ================= */
+/* На мобилке все элементы идут в одну колонку друг под другом */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    /* Отступы между блоками */
+    max-width: 400px;
+    /* Ограничиваем ширину для симуляции телефона */
+    margin: 0 auto;
+}
+
+/* Задаем минимальную высоту для блоков, чтобы было похоже на макет */
+.header {
+    min-height: 50px;
+}
+
+.menu {
+    min-height: 40px;
+}
+
+.hero {
+    min-height: 100px;
+}
+
+.main {
+    min-height: 150px;
+}
+
+.banner {
+    min-height: 50px;
+}
+
+.extra {
+    min-height: 60px;
+}
+
+.image {
+    min-height: 60px;
+}
+
+
+/* ================= 2. ПЛАНШЕТ (TABLET) ================= */
+@media (min-width: 768px) {
+    .grid-container {
+        max-width: 800px;
+
+        /*
+           Создаем 3 колонки:
+           1-я - узкая для MENU
+           2-я и 3-я - для остального контента
+        */
+        grid-template-columns: 1fr 1.5fr 1.5fr;
+
+        /*
+           Расставляем блоки по сетке с помощью grid-template-areas.
+           Точка (.) означает пустую ячейку.
+        */
+        grid-template-areas:
+            "header header header"
+            "hero   hero   hero"
+            "menu   main   main"
+            "menu   banner banner"
+            "menu   extra  image";
+    }
+
+    /* Привязываем классы к именам в сетке */
+    .header {
+        grid-area: header;
+    }
+
+    .menu {
+        grid-area: menu;
+    }
+
+    .hero {
+        grid-area: hero;
+    }
+
+    .main {
+        grid-area: main;
+    }
+
+    .banner {
+        grid-area: banner;
+    }
+
+    .extra {
+        grid-area: extra;
+    }
+
+    .image {
+        grid-area: image;
+    }
+}
+
+
+/* ================= 3. ДЕСКТОП (DESKTOP) ================= */
+@media (min-width: 1024px) {
+    .grid-container {
+        max-width: 1200px;
+
+        /*
+           На десктопе делаем 4 колонки:
+           1-я - MAIN, 2-я - пустая, 3-я и 4-я - EXTRA и IMAGE
+        */
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+
+        /*
+           Перестраиваем сетку как на картинке:
+           - HEADER слева, MENU справа
+           - HERO на всю ширину
+           - MAIN занимает 2 колонки слева, одна пустая, и справа IMAGE и EXTRA
+           - BANNER на всю ширину снизу
+        */
+        grid-template-areas:
+            "header menu menu   menu"
+            "hero   hero   hero   hero"
+            "main   main   .      image"
+            "main   main   .      extra"
+            "banner banner banner banner";
+    }
+
+    /* На десктопе можно сделать блоки повыше */
+    .hero {
+        min-height: 200px;
+    }
+
+    .main {
+        min-height: 250px;
+    }
+}
