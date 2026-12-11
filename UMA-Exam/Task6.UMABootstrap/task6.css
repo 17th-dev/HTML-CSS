@@ -17,17 +17,36 @@
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
+  min-height: 100%;
+  background-color: #10182d;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
   color: #fff;
-  background: #10182d url("./images/bg1.jpg") center/cover fixed no-repeat;
-  overflow-x: hidden;
   font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.fixed-background {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #10182d;
+  background-image: url("./images/bg1.jpg");
+  background-position: top center;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+}
+
+body > :not(.fixed-background) {
+  position: relative;
+  z-index: 1;
 }
 
 img {
@@ -145,7 +164,9 @@ img {
   line-height: 1.9;
 }
 
-.text-Agnes, .text-Admire, .text-Manhattan {
+.text-Agnes,
+.text-Admire,
+.text-Manhattan {
   display: inline-block;
   padding: 2px 8px;
   border-radius: 7px;
@@ -268,15 +289,16 @@ img {
 
 .table-modul .table {
   --bs-table-bg: transparent;
-  --bs-table-striped-bg: rgba(0,0,0,.2);
-  --bs-table-hover-bg: rgba(44,44,44,.75);
+  --bs-table-striped-bg: rgba(0, 0, 0, .2);
+  --bs-table-hover-bg: rgba(44, 44, 44, .75);
   --bs-table-color: #fff;
   min-width: 760px;
   margin: 0;
   border-collapse: separate;
   border-spacing: 0;
 }
-.table-modul .table th, .table-modul .table td {
+.table-modul .table th,
+.table-modul .table td {
   padding: 16px 20px;
   vertical-align: middle;
   border: 0;
@@ -391,7 +413,8 @@ img {
   color: #211707;
   background: linear-gradient(135deg, #ffe18a, #d99a25);
 }
-.uma-carousel .carousel-control-prev, .uma-carousel .carousel-control-next {
+.uma-carousel .carousel-control-prev,
+.uma-carousel .carousel-control-next {
   z-index: 5;
   top: 50%;
   bottom: auto;
@@ -405,7 +428,8 @@ img {
   opacity: 1;
   box-shadow: 0 0 0 3px rgba(50, 30, 10, 0.8), 0 0 18px rgba(255, 190, 55, 0.55);
 }
-.uma-carousel .carousel-control-prev-icon, .uma-carousel .carousel-control-next-icon {
+.uma-carousel .carousel-control-prev-icon,
+.uma-carousel .carousel-control-next-icon {
   width: 16px;
   height: 16px;
   background-image: none;
@@ -468,7 +492,8 @@ img {
   color: #aeb8d0;
 }
 
-.contact-lead, .form-note {
+.contact-lead,
+.form-note {
   color: #cbd4e8;
 }
 
@@ -510,7 +535,8 @@ img {
   .uma-carousel .character-art {
     height: 145px;
   }
-  .uma-carousel .carousel-control-prev, .uma-carousel .carousel-control-next {
+  .uma-carousel .carousel-control-prev,
+  .uma-carousel .carousel-control-next {
     margin-inline: 4px;
   }
   .section-space {
@@ -542,7 +568,8 @@ img {
   html {
     scroll-behavior: auto;
   }
-  .image-divider--right, .image-divider--left {
+  .image-divider--right,
+  .image-divider--left {
     animation: none;
   }
 }/*# sourceMappingURL=task6.css.map */

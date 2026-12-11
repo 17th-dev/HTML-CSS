@@ -11,6 +11,7 @@
 </head>
 
 <body>
+  <div class="fixed-background"></div>
   <nav class="navbar navbar-expand-lg navbar-dark rainbow-navbar">
     <div class="container-fluid">
       <a class="navbar-brand fw-bold text-rainbow-outline fs-2" href="#home">🐎 UMAMUSUME</a>
@@ -195,7 +196,7 @@
             <form id="contactForm">
               <div class="mb-3">
                 <label for="contactName" class="form-label">Your name</label>
-                <input type="text" class="form-control" id="contactName" name="name" placeholder="Имя"
+                <input type="text" class="form-control" id="contactName" name="name" placeholder="Name"
                   autocomplete="name" required minlength="2">
               </div>
               <div class="mb-3">
@@ -206,7 +207,7 @@
               <div class="mb-4">
                 <label for="contactMessage" class="form-label">Message</label>
                 <textarea class="form-control" id="contactMessage" name="message" rows="5"
-                  placeholder="Ваше сообщение..." required minlength="10"></textarea>
+                  placeholder="Your message..." required minlength="10"></textarea>
               </div>
               <button type="submit" class="btn contact-submit w-100">Prepare a letter</button>
               <p class="form-note mt-3 mb-0" id="formNote" role="status">The button will open the email program with the
