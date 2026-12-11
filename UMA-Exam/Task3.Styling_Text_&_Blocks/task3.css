@@ -1,0 +1,107 @@
+
+/* General styles for the page */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #151528;
+    color: #ffffff;
+}
+
+/* Header block: background, spacing and text alignment */
+.page-header {
+    padding: 35px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #8e2463, #e87924);
+    border-bottom: 4px solid #00d9ff;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.page-header p {
+    color: #ffe4ef;
+    font-size: 16px;
+}
+
+/* Main container: controls width and outer spacing */
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Profile blocks: demonstrate margin, padding and border */
+.profile-block {
+    margin-bottom: 25px;
+    padding: 25px;
+    background-color: #252542;
+    border: 2px solid #d63384;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.2);
+}
+
+/* Heading styles inside profile blocks */
+.profile-block h2 {
+    margin-top: 0;
+    color: #ffad33;
+    font-size: 25px;
+}
+
+/* Paragraph styles */
+.profile-block p {
+    color: #dedeee;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Inline span: changes only a part of the text */
+.highlight {
+    color: #00d9ff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Another inline text style */
+.special-text {
+    color: #ff8bbd;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Small label displayed as an inline-block element */
+.tag {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    color: #17172b;
+    background-color: #ffad33;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Special quote block with a different visual style */
+.quote-block {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background-color: #102b40;
+    border: 2px dashed #00d9ff;
+    border-radius: 12px;
+}
+
+.quote-block p {
+    color: #00d9ff;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Footer styles */
+.page-footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #10152b;
+    color: #ff8bbd;
+}

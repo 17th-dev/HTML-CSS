@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <title>Bootstrap practic 9.12.2026</title>
+
+</head>
+
+<body>
+    <!-- 1. Панель навигации (сами вкладки) -->
+    <ul class="nav nav-tabs mb-4" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-task1" type="button" role="tab">
+                Task 1
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-task2" type="button" role="tab">
+                Task 2
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-task3" type="button" role="tab">
+                Task 3
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-task4" type="button" role="tab">
+                Task 4
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-task5" type="button" role="tab">
+                Task 5
+            </button>
+        </li>
+    </ul>
+
+    <!-- 2. Содержимое вкладок -->
+
+    <!--Tab1-->
+    <div class="tab-content">
+        <div class="tab-pane fade show active" id="tab-task1" role="tabpanel">
+
+            <!-- Кнопка открытия -->
+            <button type="button" class="btn btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#myModal">
+                Открыть окно
+            </button>
+
+            <!-- Само окно -->
+            <dialog id="myModal" class="dialog" aria-labelledby="myModalTitle">
+
+                <div class="dialog-header">
+                    <h2 class="dialog-title" id="myModalTitle">Modal window</h2>
+                    <!-- Кнопка закрытия (крестик) -->
+                    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Закрыть"></button>
+                </div>
+
+                <div class="dialog-body">
+                    <p>Text</p>
+                    <div class="form-field">
+                        <input type="checkbox" id="checkDescription" class="check" />
+                        <div class="form-field-content">
+                            <label for="checkDescription">You accept condition?</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dialog-footer">
+                    <button type="button" class="btn btn-outline theme-secondary" data-bs-dismiss="dialog">
+                        Close
+                    </button>
+                    <button type="button" class="btn btn-solid theme-primary">
+                        Save
+                    </button>
+                </div>
+            </dialog>
+        </div>
+
+
+        <!--Tab2-->
+        <div class="tab-pane fade" id="tab-task2" role="tabpanel">
+            <p>Create tabs on web page.</p>
+        </div>
+
+        <!--Tab3-->
+        <div class="tab-pane fade" id="tab-task3" role="tabpanel">
+            <form id="registerForm" class="vstack gap-4" data-bs-validate="valid" novalidate>
+
+                <!-- Поле Name -->
+                <div class="form-field">
+                    <label for="userName" class="form-label">Login</label>
+                    <input type="text" class="form-control" id="userName" name="name" placeholder="PupaLupowna2007"
+                        minlength="2" required>
+                    <div class="invalid-feedback">Input login.</div>
+                    <div class="valid-feedback">Accepted!</div>
+                </div>
+
+                <!-- Поле Email -->
+                <div class="form-field">
+                    <label for="userEmail" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="userEmail" name="email"
+                        placeholder="pupalupa@gmail.com" required>
+                    <div class="invalid-feedback">Input correct email.</div>
+                </div>
+
+                <!-- Поле Password + встроенный индикатор сложности -->
+                <div class="form-field">
+                    <label for="userPassword" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="userPassword" name="password" minlength="8"
+                        required>
+
+                    <!-- Индикатор сложности пароля (работает автоматически через ваш JS-бандл) -->
+                    <div class="strength" data-bs-strength>
+                        <div class="strength-segment"></div>
+                        <div class="strength-segment"></div>
+                        <div class="strength-segment"></div>
+                        <div class="strength-segment"></div>
+                    </div>
+                    <span class="strength-text"></span>
+
+                    <div class="invalid-feedback">Short password, minimal leght 8 symbols.</div>
+                </div>
+                <button type="submit" class="btn btn-solid theme-primary mt-2">
+                    Create account
+                </button>
+            </form>
+        </div>
+
+        <!--Tab4-->
+        <div class="tab-pane fade" id="tab-task4" role="tabpanel">
+            <div class="form-field">
+                <input type="checkbox" id="checkprimary" class="check theme-primary" checked />
+                <label for="checkprimary">Example primary checkbox</label>
+            </div>
+            <div class="form-field">
+                <input type="checkbox" id="checkaccent" class="check theme-accent" checked />
+                <label for="checkaccent">Example accent checkbox</label>
+            </div>
+            <div class="form-field">
+                <input type="checkbox" id="checksuccess" class="check theme-success" checked />
+                <label for="checksuccess">Example success checkbox</label>
+            </div>
+            <div class="form-field">
+                <input type="checkbox" id="checkdanger" class="check theme-danger" checked />
+                <label for="checkdanger">Example danger checkbox</label>
+            </div>
+            <div class="form-field">
+                <input type="checkbox" id="checkwarning" class="check theme-warning" checked />
+                <label for="checkwarning">Example warning checkbox</label>
+            </div>
+        </div>
+
+        <!--Tab5-->
+        <div class="tab-pane fade" id="tab-task5" role="tabpanel">
+            <!-- Поле firstname -->
+            <div class="form-field">
+                <label for="userFirstname" class="form-label">Firstname:</label>
+                <input type="text" class="form-control" id="userFirstname" name="firstname" placeholder="Pupa"
+                    minlength="2" required>
+            </div>
+            <!-- Поле lastname -->
+            <div class="form-field">
+                <label for="userLastname" class="form-label">Lastname:</label>
+                <input type="text" class="form-control" id="userLastname" name="lastname" placeholder="Lupowna"
+                    minlength="2" required>
+            </div>
+            <!-- Поле email -->
+            <div class="form-field">
+                <label for="userEmail" class="form-label">Email:</label>
+                <input type="text" class="form-control" id="userEmail" name="email"
+                    placeholder="pupalupowna228@pochta.ru" minlength="2" required>
+            </div>
+            <div class="form-field">
+                <label for="userPassword" class="form-label">Password:</label>
+                <input type="password" class="form-control" id="userPassword" name="password" minlength="8" required>
+            </div>
+            <div class="form-field">
+                <label for="userPasswordConfirmation" class="form-label">Password:</label>
+                <input type="password" class="form-control" id="userPasswordConfirmation" name="passwordconfirmation"
+                    minlength="8" required>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+</html>

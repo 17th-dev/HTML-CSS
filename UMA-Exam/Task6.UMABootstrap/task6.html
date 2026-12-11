@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182d">
+  <title>UMAMUSUME — Pretty Derby</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="task6.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark rainbow-navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-rainbow-outline fs-2" href="#home">🐎 UMAMUSUME</a>
+      <button class="navbar-toggler rainbow-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#statistics">STATISTICS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#participants">PARTICIPANTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-header" id="home">
+    <img src="./images/UMAHeader.JPG" alt="" class="hero-img">
+    <div class="hero-content">
+      <h1 class="display-3 fw-bold text-rainbow-thin">Uma Musume</h1>
+      <p class="lead text-rainbow-thin">Pony-girls who strive to win the Pretty Derby.</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="container section-space intro-section">
+      <div class="row">
+        <div class="col-lg-9 mx-auto text-center">
+          <div class="custom-intro">
+            <h2 class="mb-4">My favorite racers!</h2>
+            <p>There are many talented athletes in the world of Uma Musume. My favorites are
+              <strong class="text-Admire">Admire Vega</strong>,
+              <strong class="text-Manhattan">Manhattan Cafe</strong> and
+              <strong class="text-Agnes">Agnes Tachyon</strong>.
+              Their stories, designs and charisma inspired me to make this page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Анимированный разделитель: справа остаётся свободный край -->
+    <section class="image-divider image-divider--right" aria-label="Uma Musume artwork">
+      <img src="./images/Uma-Musume-Pretty-Derby.jpg" alt="Uma Musume artwork" class="divider-image">
+    </section>
+
+    <section class="container section-space" id="statistics">
+      <div class="table-modul">
+        <h2 class="section-title text-center mb-4">Uma statistics</h2>
+        <div class="rainbow-table-wrap">
+          <table class="table table-dark table-striped table-hover text-center m-0">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Wins</th>
+                <th>Lose</th>
+                <th>Races</th>
+                <th>Experience</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Admire Vega</td>
+                <td>17</td>
+                <td>12</td>
+                <td>3</td>
+                <td>15</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Manhattan Cafe</td>
+                <td>18</td>
+                <td>10</td>
+                <td>5</td>
+                <td>15</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>Agnes Tachyon</td>
+                <td>16</td>
+                <td>8</td>
+                <td>4</td>
+                <td>12</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>Special Week</td>
+                <td>17</td>
+                <td>14</td>
+                <td>1</td>
+                <td>15</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Silence Suzuka</td>
+                <td>16</td>
+                <td>11</td>
+                <td>2</td>
+                <td>13</td>
+                <td>2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Второй анимированный разделитель: слева остаётся свободный край -->
+    <section class="image-divider image-divider--left" aria-label="Uma Musume artwork">
+      <img src="./images/umamusume-pretty-derby-winning-ticket-taiki-shuttle-and-winning-ticket-in-a-cool-pose.jpg"
+        alt="Uma Musume race artwork" class="divider-image">
+    </section>
+
+    <section class="container section-space" id="participants">
+      <h2 class="section-title text-center mb-5">Featured participants</h2>
+      <div id="umaCarousel" class="carousel slide uma-carousel" data-bs-ride="carousel" data-bs-interval="5500">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#umaCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Слайд 1"></button>
+          <button type="button" data-bs-target="#umaCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+          <button type="button" data-bs-target="#umaCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./images/slide1.jpg" class="uma-slide-img" alt="">
+            <div class="carousel-card-wrapper">
+              <article class="card character-card">
+                <div class="card-body text-center">
+                  <img src="./images/admire-vega.png" class="character-art" alt="Адмир Вега">
+                  <div class="character-name">🐎 Admire Vega</div>
+                  <p class="card-text">An incredible tactician. Her strategy in races always leads to victory.</p>
+                  <a href="#contact" class="btn">More</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="./images/slide2.jpg" class="uma-slide-img" alt="">
+            <div class="carousel-card-wrapper">
+              <article class="card character-card">
+                <div class="card-body text-center">
+                  <img src="./images/manhattancafecard.png" class="character-art" alt="Манхэттен Кафе">
+                  <div class="character-name">🐎 Manhattan Cafe</div>
+                  <p class="card-text">The embodiment of endurance. She leaves her rivals far behind in long‑distance
+                    races.</p>
+                  <a href="#contact" class="btn">More</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="./images/slide3.jpg" class="uma-slide-img" alt="">
+            <div class="carousel-card-wrapper">
+              <article class="card character-card">
+                <div class="card-body text-center">
+                  <img src="./images/AGNESTACHYONcard.png" class="character-art" alt="Тахион Агнес">
+                  <div class="character-name">🐎 Agnes Tachyon</div>
+                  <p class="card-text">Mysterious and incredibly fast. Her surge at the finish line is unmatched.</p>
+                  <a href="#contact" class="btn">More</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#umaCarousel" data-bs-slide="prev"
+          aria-label="Предыдущий слайд"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#umaCarousel" data-bs-slide="next"
+          aria-label="Следующий слайд"><span class="carousel-control-next-icon"></span></button>
+      </div>
+    </section>
+
+    <section class="container section-space contact-section" id="contact">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-9 col-lg-7">
+          <div class="contact-card">
+            <h2 class="section-title text-center mb-4">Contact us</h2>
+            <p class="contact-lead text-center">Do you have a question or would you like to share your opinion? Write a
+              message.</p>
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="contactName" class="form-label">Your name</label>
+                <input type="text" class="form-control" id="contactName" name="name" placeholder="Имя"
+                  autocomplete="name" required minlength="2">
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="contactEmail" name="email" placeholder="name@example.com"
+                  autocomplete="email" required>
+              </div>
+              <div class="mb-4">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="5"
+                  placeholder="Ваше сообщение..." required minlength="10"></textarea>
+              </div>
+              <button type="submit" class="btn contact-submit w-100">Prepare a letter</button>
+              <p class="form-note mt-3 mb-0" id="formNote" role="status">The button will open the email program with the
+                filled-in letter. An automatic send requires a server or a form processing service.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer text-center">
+    <p class="mb-0">© 2026 Training camp Traysen.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // УКАЖИ СВОЙ EMAIL ВМЕСТО адреса@example.com
+    const contactRecipient = "адрес@example.com";
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      if (contactRecipient === "адрес@example.com") {
+        document.getElementById("formNote").textContent =
+          "Specify your address in the contactRecipient variable at the bottom of the HTML file — right now, the recipient is not configured.";
+        return;
+      }
+      const data = new FormData(this);
+      const subject = encodeURIComponent("A message from the UMAMUSUME website");
+      const body = encodeURIComponent(
+        "Name: " + data.get("name") + "\nEmail: " + data.get("email") +
+        "\n\nMessage:\n" + data.get("message")
+      );
+      window.location.href = "mailto:" + contactRecipient + "?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+
+</html>
